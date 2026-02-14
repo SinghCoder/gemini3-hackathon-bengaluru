@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सरलफ़ोन</string>
+    <string name="accessibility_service_description">सरलफ़ोन आपके फ़ोन को आसान बनाता है। यह ऐप्स की स्क्रीन पढ़कर आपकी भाषा में बड़े बटन दिखाता है।\n\nSaralPhone simplifies your phone by reading app screens and showing big buttons in your language.</string>
+    <string name="btn_speak">🎤 बोलिए</string>
+    <string name="btn_enable_service">⚙️ सेवा चालू करें</string>
+    <string name="status_ready">तैयार है! बोलिए क्या करना है…</string>
+    <string name="status_listening">🎤 सुन रहे हैं…</string>
+    <string name="status_thinking">🤔 समझ रहे हैं…</string>
+    <string name="status_acting">📲 कर रहे हैं…</string>
+</resources>

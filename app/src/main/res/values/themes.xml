@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SaralPhone" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#8AB4F8</item>
+        <item name="colorPrimaryContainer">#1E3A5F</item>
+        <item name="colorOnPrimary">#202124</item>
+        <item name="colorSecondary">#81C995</item>
+        <item name="colorSecondaryContainer">#1B3626</item>
+        <item name="colorError">#F28B82</item>
+        <item name="colorSurface">#131314</item>
+        <item name="colorOnSurface">#E3E3E3</item>
+        <item name="android:statusBarColor">#131314</item>
+        <item name="android:navigationBarColor">#131314</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
